@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap');
 
 :root {
-  --bg: #f7f7f2;
-  --ink: #141414;
-  --muted: #5b5b5b;
-  --line: #e0e0db;
-  --accent: #1f7d94;
+  --bg: #ffffff;
+  --ink: #111111;
+  --muted: #888888;
+  --line: #e0e0e0;
+  --accent: #333333;
 }
 
 * {
