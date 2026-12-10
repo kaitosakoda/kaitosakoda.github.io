@@ -187,7 +187,7 @@ section h2 {
 .work-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 32px;
 }
 
 .work-item {
